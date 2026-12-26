@@ -2,75 +2,66 @@
 
 # Leandro Jessé
 
-**Desenvolvedor de produtos com IA — criador do Job & Comissões, sistema de gestão para barbearias.**
+**Desenvolvedor de produtos com IA · Sistemas de gestão para barbearias**
 
-Barbeiro em Recife que construiu o próprio sistema para sair do caderno.
-Dirijo a IA, testo na tela real e só publico o que funciona em produção.
+Construo produtos digitais a partir de problemas reais de operação,
+com entrega contínua, testes automatizados e validação em produção.
+
+[Produto](https://www.jobecomissoes.com.br) · [LinkedIn](https://www.linkedin.com/in/leandro-jess%C3%A9-7b575539a/) · [TikTok](https://www.tiktok.com/@recoadevfullstack)
 
 </div>
 
 ---
 
+## Sobre
+
+Sou barbeiro e desenvolvedor de produtos em Recife. Transformei a rotina da barbearia — agenda, comissões, vales e fechamento do mês — em um sistema completo, hoje em produção e em piloto com barbearias reais.
+
+Trabalho dirigindo IA como ferramenta de engenharia: defino o produto, quebro a entrega em frentes pequenas, audito antes de executar, exijo testes verdes antes de publicar e valido cada mudança na tela real, no celular e no computador.
+
 ## Produto principal
 
-### Job & Comissões — sistema de gestão para barbearias
+### Job & Comissões
 
-**Produto no ar:** [www.jobecomissoes.com.br](https://www.jobecomissoes.com.br) · **Repositório:** [leorecoa/Job-e-Comiss-es](https://github.com/leorecoa/Job-e-Comiss-es)
+**[www.jobecomissoes.com.br](https://www.jobecomissoes.com.br)** · [Repositório](https://github.com/leorecoa/Job-e-Comiss-es)
 
-Sistema em produção que roda a operação diária de barbearias: agendamento online público, agenda, serviços, profissionais, vendas, comissões e fechamento financeiro mensal. Nasceu do fluxo real da barbearia onde trabalho e está em piloto controlado.
+Plataforma de gestão para barbearias que cobre a operação inteira:
 
-O que ele tem funcionando:
+- **Agendamento online público** — link próprio por barbearia, com nome, logo, capa e cor da loja, proteção anti-robô e confirmação automática.
+- **Agenda e equipe** — profissionais, serviços, horários e convites de acesso por e-mail.
+- **Financeiro completo** — vendas, comissões por profissional, vales com desconto automático do saldo, fechamento mensal e pagamento de comissões com histórico auditável, pagamento parcial e estorno.
+- **Assinatura integrada** — planos Essencial e Equipe, período de teste, tolerância e cobrança recorrente via Asaas com webhook validado.
+- **Multi-tenancy** — isolamento de dados por barbearia no banco, com papéis de dono, barbeiro e administrador.
+- **Operação em produção** — domínio próprio, e-mail transacional, monitoramento de erros, aplicativo Android em teste fechado na Play Store e página pública otimizada para compartilhamento.
 
-- **Multi-tenancy com isolamento no banco** — cada barbearia enxerga só os próprios dados, com papéis de dono, barbeiro e administrador.
-- **Integridade financeira** — comissão por profissional, vales persistidos e descontados do saldo, fechamento mensal como conferência e pagamento de comissão registrado à parte, com pagamento parcial e estorno preservando o histórico.
-- **Assinatura integrada** — planos Essencial e Equipe, teste de 14 dias e período de tolerância, com cobrança via Asaas e webhook validado com evento real do provedor.
-- **Agendamento público protegido** — verificação anti-robô e validação de telefone no link público de cada barbearia.
-- **Operação real** — domínio próprio, e-mail transacional, monitoramento de erros com correção direta e aplicativo Android em teste fechado na Play Store.
-- **Disciplina de entrega** — mudanças em pedaços pequenos, merge só com testes verdes, documentação atualizada junto e conferência em produção depois de cada entrega.
+**Stack:** React · TypeScript · Vite · Tailwind CSS · Supabase (Auth, PostgreSQL, Storage) · Vercel · Sentry · Resend · Asaas · Vitest · Playwright · GitHub Actions
 
-**Stack do produto:** React, TypeScript, Vite, Tailwind CSS, Supabase (Auth, PostgreSQL, Storage), Vercel, Sentry, Resend e Asaas.
+## Como entrego
 
----
-
-## Como eu trabalho
-
-Não sou desenvolvedor full stack — ainda. Desenvolvo produtos dirigindo IA:
-
-- Defino o problema a partir da operação real da barbearia.
-- Quebro o trabalho em frentes pequenas, com ordem e critério de pronto.
-- Audito antes de executar e exijo coerência visual em todas as telas.
-- Testo na tela real, no celular e no computador, antes de considerar pronto.
-- Segredos e chaves nunca passam por chat; produção só muda com verificação.
-
----
+- **Produto antes do código** — cada frente nasce de uma dor real da operação.
+- **Auditoria antes da execução** — analiso impacto e coerência antes de alterar qualquer tela.
+- **Entregas pequenas e verificadas** — pull requests enxutos, merge apenas com CI verde e conferência em produção após cada publicação.
+- **Coerência visual total** — mesmo padrão de fundo, respiro, botão e estado em todas as telas, sem exceção.
+- **Segurança operacional** — segredos fora de chat e de repositório, migrações com backup e cobrança real só após validação ponta a ponta.
 
 ## Outros projetos
 
 ### RagResover
-
 Plataforma de perguntas e respostas sobre documentos privados, com busca semântica e respostas com fontes citadas.
-
-**Repositório:** [leorecoa/RagResover](https://github.com/leorecoa/RagResover)
+[Repositório](https://github.com/leorecoa/RagResover)
 
 ### Mansão Maromba
+E-commerce com catálogo, carrinho persistente, checkout protegido, controle de estoque e administração por papéis.
+[Repositório](https://github.com/leorecoa/Projeto-Site-Mansao-Maromba)
 
-Loja virtual com catálogo, carrinho persistente, checkout protegido e área administrativa.
+## Foco atual
 
-**Repositório:** [leorecoa/Projeto-Site-Mansao-Maromba](https://github.com/leorecoa/Projeto-Site-Mansao-Maromba)
-
----
-
-## Aprendendo agora
-
-- Fundamentos de programação e leitura de código
-- Inglês, um pouco todo dia
-
-
----
+- Evoluir o Job & Comissões com barbearias em piloto
+- Aprofundar fundamentos de programação e leitura de código
+- Inglês aplicado ao trabalho, um pouco todos os dias
 
 ## Contato
 
 - **Produto:** [www.jobecomissoes.com.br](https://www.jobecomissoes.com.br)
-- **GitHub:** [github.com/leorecoa](https://github.com/leorecoa)
 - **LinkedIn:** [linkedin.com/in/leandro-jessé-7b575539a](https://www.linkedin.com/in/leandro-jess%C3%A9-7b575539a/)
-- **TikTok (desenvolvimento):** [@recoadevfullstack](https://www.tiktok.com/@recoadevfullstack)
+- **GitHub:** [github.com/leorecoa](https://github.com/leorecoa)
