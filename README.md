@@ -64,7 +64,7 @@ Loja virtual com catálogo, carrinho persistente, checkout protegido e área adm
 
 - Fundamentos de programação e leitura de código
 - Inglês, um pouco todo dia
-- Concluir os estudos pela EJA
+
 
 ---
 
