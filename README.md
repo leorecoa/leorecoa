@@ -2,77 +2,75 @@
 
 # Leandro Jessé
 
-**Full Stack Developer building product-driven applications with React, TypeScript, FastAPI, PostgreSQL and Supabase.**
+**Desenvolvedor de produtos com IA — criador do Job & Comissões, sistema de gestão para barbearias.**
 
-I build practical software products with structured architecture, secure data access, tested business rules and production-oriented delivery.
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=111827" alt="React 19" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=111827" alt="Supabase" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
+Barbeiro em Recife que construiu o próprio sistema para sair do caderno.
+Dirijo a IA, testo na tela real e só publico o que funciona em produção.
 
 </div>
 
 ---
 
-## Featured product
+## Produto principal
 
-### Job e Comissões — multi-tenant SaaS for barbershops
+### Job & Comissões — sistema de gestão para barbearias
 
-**Live product:** [www.jobecomissoes.com.br](https://www.jobecomissoes.com.br) · **Repository:** [leorecoa/Job-e-Comiss-es](https://github.com/leorecoa/Job-e-Comiss-es)
+**Produto no ar:** [www.jobecomissoes.com.br](https://www.jobecomissoes.com.br) · **Repositório:** [leorecoa/Job-e-Comiss-es](https://github.com/leorecoa/Job-e-Comiss-es)
 
-A production SaaS that runs the daily operation of barbershops: public online booking, agenda, services, professionals, sales, commissions and monthly financial closing — built from a real barbershop workflow and now in a controlled pilot.
+Sistema em produção que roda a operação diária de barbearias: agendamento online público, agenda, serviços, profissionais, vendas, comissões e fechamento financeiro mensal. Nasceu do fluxo real da barbearia onde trabalho e está em piloto controlado.
 
-**What it proves in production**
+O que ele tem funcionando:
 
-- **Multi-tenancy with database-level isolation** — every record is scoped by `barbershop_id`, enforced by PostgreSQL Row Level Security, with owner, barber and Super Admin roles.
-- **Financial integrity** — commissions calculated per professional, advances (vales) persisted and deducted from the balance, monthly closing as a review step, and effective commission payments recorded separately with amount, date, method, responsible user, partial payments and reversals that preserve history.
-- **Subscription billing** — Essencial and Equipe plans with a 14-day trial and grace period, integrated with Asaas; the full subscribe, pay and cancel cycle was validated in sandbox, including webhook processing with a real provider event. Production charging is being activated.
-- **Protected public booking** — Cloudflare Turnstile, honeypot and phone validation on the public `/book` flow.
-- **Operations** — custom domain, transactional email through Resend, Sentry error monitoring with direct fixes, support panel and an assisted WhatsApp message queue.
-- **Delivery discipline** — small pull requests, merge only on fully green CI (unit, integration and Playwright critical flows), main-branch checks verified after every merge, documentation updated in the same pull request.
+- **Multi-tenancy com isolamento no banco** — cada barbearia enxerga só os próprios dados, com papéis de dono, barbeiro e administrador.
+- **Integridade financeira** — comissão por profissional, vales persistidos e descontados do saldo, fechamento mensal como conferência e pagamento de comissão registrado à parte, com pagamento parcial e estorno preservando o histórico.
+- **Assinatura integrada** — planos Essencial e Equipe, teste de 14 dias e período de tolerância, com cobrança via Asaas e webhook validado com evento real do provedor.
+- **Agendamento público protegido** — verificação anti-robô e validação de telefone no link público de cada barbearia.
+- **Operação real** — domínio próprio, e-mail transacional, monitoramento de erros com correção direta e aplicativo Android em teste fechado na Play Store.
+- **Disciplina de entrega** — mudanças em pedaços pequenos, merge só com testes verdes, documentação atualizada junto e conferência em produção depois de cada entrega.
 
-**Stack:** React 19, TypeScript, Vite, Tailwind CSS, Supabase (Auth, PostgreSQL, RLS, Storage), Vercel, Sentry, Resend, Asaas, Vitest, Playwright, GitHub Actions.
-
----
-
-## Other projects
-
-### RagResover — local-first RAG platform
-
-Retrieval-Augmented Generation platform for private documents: ingestion of PDF, DOCX, TXT, Markdown and JSON, chunking, embeddings, PostgreSQL with pgvector, semantic search and answers with cited sources. FastAPI backend, React interface, Docker Compose, Alembic migrations and automated backend tests.
-
-**Repository:** [leorecoa/RagResover](https://github.com/leorecoa/RagResover)
-
-### Mansão Maromba — e-commerce application
-
-Full stack store with product discovery, persistent cart, protected checkout, order processing with stock control, Google OAuth, role-based administration and Supabase Row Level Security. React 19, TypeScript, Zustand, TanStack Query, Vitest and Playwright.
-
-**Repository:** [leorecoa/Projeto-Site-Mansao-Maromba](https://github.com/leorecoa/Projeto-Site-Mansao-Maromba)
+**Stack do produto:** React, TypeScript, Vite, Tailwind CSS, Supabase (Auth, PostgreSQL, Storage), Vercel, Sentry, Resend e Asaas.
 
 ---
 
-## GitHub achievements
+## Como eu trabalho
 
-- **Pull Shark x3** — 128+ merged pull requests, earned through the continuous delivery of Job e Comissões.
-- **Quickdraw** — fast issue and pull request resolution.
+Não sou desenvolvedor full stack — ainda. Desenvolvo produtos dirigindo IA:
 
-## Engineering focus
+- Defino o problema a partir da operação real da barbearia.
+- Quebro o trabalho em frentes pequenas, com ordem e critério de pronto.
+- Audito antes de executar e exijo coerência visual em todas as telas.
+- Testo na tela real, no celular e no computador, antes de considerar pronto.
+- Segredos e chaves nunca passam por chat; produção só muda com verificação.
 
-- Multi-tenant SaaS and operational management systems
-- Financial rules modeled before the interface, with auditable history
-- Secure Supabase applications with Row Level Security
-- API development with FastAPI
-- Automated tests, CI and production validation
+---
 
-## Contact
+## Outros projetos
 
-- **Product:** [www.jobecomissoes.com.br](https://www.jobecomissoes.com.br)
+### RagResover
+
+Plataforma de perguntas e respostas sobre documentos privados, com busca semântica e respostas com fontes citadas.
+
+**Repositório:** [leorecoa/RagResover](https://github.com/leorecoa/RagResover)
+
+### Mansão Maromba
+
+Loja virtual com catálogo, carrinho persistente, checkout protegido e área administrativa.
+
+**Repositório:** [leorecoa/Projeto-Site-Mansao-Maromba](https://github.com/leorecoa/Projeto-Site-Mansao-Maromba)
+
+---
+
+## Aprendendo agora
+
+- Fundamentos de programação e leitura de código
+- Inglês, um pouco todo dia
+- Concluir os estudos pela EJA
+
+---
+
+## Contato
+
+- **Produto:** [www.jobecomissoes.com.br](https://www.jobecomissoes.com.br)
 - **GitHub:** [github.com/leorecoa](https://github.com/leorecoa)
 - **LinkedIn:** [linkedin.com/in/leandro-jessé-7b575539a](https://www.linkedin.com/in/leandro-jess%C3%A9-7b575539a/)
-- **TikTok (development):** [@recoadevfullstack](https://www.tiktok.com/@recoadevfullstack)
+- **TikTok (desenvolvimento):** [@recoadevfullstack](https://www.tiktok.com/@recoadevfullstack)
