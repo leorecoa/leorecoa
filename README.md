@@ -1,11 +1,10 @@
 <div align="center">
 
-<img src="assets/banner-animado.svg" alt="Leandro Jessé — Desenvolvedor de produtos com IA" width="100%" />
+<img src="assets/banner-animado.svg" alt="Leandro Jessé — Builder de SaaS em produção" width="100%" />
+
+# Construo SaaS que cobra. Do problema real à produção, com testes, cobrança e retenção.
 
 **Desenvolvedor de produtos com IA · Sistemas de gestão para barbearias**
-
-Construo produtos digitais a partir de problemas reais de operação,
-com entrega contínua, testes automatizados e validação em produção.
 
 [Job & Comissões](https://www.jobecomissoes.com.br) · [LeiaNota](https://leianota.onrender.com) · [Portfólio](https://portfolio-vert-alpha-h2mwblh056.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/leandro-jesse-dev/)
 
@@ -15,9 +14,11 @@ com entrega contínua, testes automatizados e validação em produção.
 
 ## Sobre
 
-Sou barbeiro e desenvolvedor de produtos em Recife. Transformei a rotina da barbearia — agenda, comissões, vales e fechamento do mês — em um sistema completo, hoje em produção e em piloto com barbearias reais.
+Builder de SaaS em produção. Transformo operação real em sistema que cobra, retém e escala.
 
-Trabalho dirigindo IA como ferramenta de engenharia: defino o produto, quebro a entrega em frentes pequenas, audito antes de executar, exijo testes verdes antes de publicar e valido cada mudança na tela real, no celular e no computador.
+Criei o Job & Comissões a partir da rotina de uma barbearia real. Hoje ele está em produção, com cobrança recorrente via Asaas validada com pagamento real, arquitetura multi-tenant e 81 migrações aplicadas em produção com backup antes das mudanças de banco.
+
+Trabalho dirigindo IA como ferramenta de engenharia: defino o produto, quebro a entrega em frentes pequenas, exijo testes verdes e valido em produção.
 
 ## Produtos
 
@@ -25,44 +26,43 @@ Trabalho dirigindo IA como ferramenta de engenharia: defino o produto, quebro a 
 
 **[www.jobecomissoes.com.br](https://www.jobecomissoes.com.br)** · [Repositório](https://github.com/leorecoa/Job-e-Comiss-es)
 
-Plataforma de gestão para barbearias que cobre a operação inteira:
+SaaS multi-tenant para barbearias que tira a operação do caderno e da conversa solta: o cliente agenda pelo link próprio da barbearia, a equipe trabalha sobre a mesma agenda e o dono fecha o mês sabendo exatamente quanto entrou, quanto é de cada profissional e quanto já foi pago.
 
-- **Agendamento online público** — link próprio por barbearia, com nome, logo, capa e cor da loja, proteção anti-robô e confirmação por e-mail.
-- **Agenda e equipe** — profissionais, serviços, horários e convites de acesso por e-mail.
-- **Financeiro completo** — vendas, comissões por profissional, vales, fechamento mensal e histórico auditável.
-- **Fidelidade por selos** — cartão do cliente com Google Wallet no Android e link no iPhone, sempre com a identidade da barbearia.
-- **Assinatura integrada** — planos Essencial e Equipe, período de teste e cobrança recorrente via Asaas com webhook validado.
-- **Multi-tenancy** — isolamento de dados por barbearia no banco, com papéis de dono, barbeiro e administrador.
-- **Operação em produção** — domínio próprio, e-mail transacional, monitoramento de erros e aplicativo Android em teste fechado na Play Store.
+- **Agendamento público em 4 passos** — link próprio por barbearia, editável pelo dono, com nome, logo, capa e cor da loja, proteção anti-robô e confirmação por e-mail com a identidade da barbearia.
+- **Agenda, clientes e equipe** — serviços, horários, profissionais e acesso por convite, com papéis de dono, barbeiro e administrador.
+- **Financeiro auditável** — comissões por profissional, vales com desconto automático, fechamento do mês com retrato gravado e pagamento separado, inclusive parcial. Fechamento pago não aparece como aguardando pagamento.
+- **Retenção do cliente** — fidelidade por selos com cartão no Google Wallet no Android e link no iPhone, recado do dono no cartão salvo e avaliações do Google, sempre com a cara da barbearia dona.
+- **Cobrança que funciona** — assinatura recorrente via Asaas, validada de ponta a ponta em produção com pagamento real via Pix, webhook idempotente e preço contratado preservado para quem já assina.
+- **Isolamento por barbearia** — multi-tenancy com RLS no banco: cada barbearia enxerga somente os próprios dados.
+- **Operação em produção** — domínio próprio, e-mail transacional, monitoramento de erros, SEO técnico e aplicativo Android em teste fechado na Play Store.
 
-**Stack:** React · TypeScript · Vite · Tailwind CSS · Supabase · Vercel · Sentry · Resend · Asaas · Vitest · Playwright · GitHub Actions
+**Stack:** React 19 · TypeScript · Vite · Tailwind CSS · Supabase · Vercel · Asaas · Resend · Sentry · Vitest · Playwright · GitHub Actions
 
 ### LeiaNota
 
 **[leianota.onrender.com](https://leianota.onrender.com)** · [Repositório](https://github.com/leorecoa/LeiaNota)
 
-Documentos e contas a pagar para empresas: upload, extração determinística, revisão humana, proteção contra duplicidade, exportação e busca com fonte citada, com isolamento por empresa.
+Documentos e contas a pagar para empresas sem digitação manual: upload, extração determinística, revisão humana antes de aprovar, proteção contra duplicidade, exportação e busca com a fonte citada — cada empresa isolada das demais.
+
+### MostraLoja
+
+[Repositório](https://github.com/leorecoa/Projeto-Site-Mansao-Maromba)
+
+Vitrine digital em evolução para o dono apresentar produtos sem dificuldade, sobre uma base com catálogo, carrinho, checkout protegido, controle de estoque e administração por papéis, em identidade visual limpa e própria.
 
 ## Como entrego
 
-- **Produto antes do código** — cada frente nasce de uma dor real da operação.
-- **Auditoria antes da execução** — analiso impacto e coerência antes de alterar qualquer tela.
-- **Entregas pequenas e verificadas** — pull requests enxutos, merge apenas com CI verde e conferência em produção após cada publicação.
-- **Coerência visual total** — mesmo padrão de fundo, respiro, botão e estado em todas as telas, sem exceção.
-- **Segurança operacional** — segredos fora de chat e de repositório, migrações com backup e cobrança real só após validação ponta a ponta.
-
-## Outros projetos
-
-### Mansão Maromba
-E-commerce com catálogo, carrinho persistente, checkout protegido, controle de estoque e administração por papéis.
-[Repositório](https://github.com/leorecoa/Projeto-Site-Mansao-Maromba)
+- **Produto antes do código** — cada frente nasce de uma dor real da operação, não de lista de funcionalidades.
+- **Auditoria antes da execução** — impacto, coerência e regressão são analisados antes de alterar qualquer tela ou regra.
+- **Entregas pequenas e verificadas** — pull requests enxutos, merge somente com CI verde e conferência da main e da produção depois de cada publicação.
+- **Coerência visual total** — mesmo padrão em todas as telas e superfícies vizinhas, sem regressão do que já foi aprovado.
+- **Segurança operacional** — segredos fora do repositório, migrações com backup antes, documentação conferida contra a produção a cada entrega e cobrança real somente após validação ponta a ponta.
 
 ## Foco atual
 
-- Evoluir o Job & Comissões com barbearias em piloto
-- Validar o LeiaNota com documentos reais e piloto pago
-- Aprofundar fundamentos de programação e leitura de código
-- Inglês aplicado ao trabalho, um pouco todos os dias
+- Converter o piloto do Job & Comissões em assinantes pagantes
+- Validar o LeiaNota com piloto pago
+- Construir produtos que sobrevivem sem mim: com teste, documentação e processo
 
 ## Contato
 
